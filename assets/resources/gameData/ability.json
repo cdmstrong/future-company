@@ -1,0 +1,145 @@
+[
+  {
+    "id": "1",
+    "name": "别人家的孩子",
+    "desc": "学习能力强，天生好学，学习能力+5/级",
+    "level": 1,
+    "effect": {
+      "learn": 3
+    },
+    "percent": 100,
+    "type": 1
+  },
+  {
+    "id": "2",
+    "name": "商贾基因",
+    "desc": "富有经商头脑，商业天赋 +5/级",
+    "level": 1,
+    "effect": {
+      "boss": 5
+    },
+    "percent": 100,
+    "type": 1
+  },
+  {
+    "id": "3",
+    "name": "遗传病",
+    "desc": "非常招病毒的喜欢，寿命 -1月/级",
+    "level": 1,
+    "effect": {
+      "life": -1
+    },
+    "percent": 100,
+    "type": 1
+  },
+  {
+    "id": "4",
+    "name": "幸运儿",
+    "desc": "获得优秀卡牌的概率提升，幸运值 +5点/级",
+    "level": 1,
+    "effect": {
+      "lucky": 2
+    },
+    "percent": 70,
+    "type": 1
+  },
+  {
+    "id": "5",
+    "name": "强健体魄",
+    "desc": "最大体力获得提升，体力每月 +20点/级",
+    "level": 1,
+    "effect": {
+      "power": 20
+    },
+    "percent": 100,
+    "type": 2
+  },
+  {
+    "id": "income",
+    "name": "富二代基因",
+    "desc": "继承家里的产业，被动收入增加，+500元/级",
+    "level": 1,
+    "effect": {
+      "monthIncome": 200
+    },
+    "percent": 75,
+    "type": 2
+  },
+  {
+    "id": "count",
+    "name": "RMB玩家",
+    "desc": "每个月多获取N张卡牌,基于你修炼的等级， +1张/级",
+    "level": 1,
+    "effect": {
+      "card": 1
+    },
+    "percent": 70,
+    "type": 1
+  },
+  {
+    "id": "8",
+    "name": "颜王",
+    "desc": "一米八，明星脸，天生的男神，魅力+5/级",
+    "level": 1,
+    "effect": {
+      "charm": 3
+    },
+    "percent": 100,
+    "type": 1
+  },
+  {
+    "id": "9",
+    "name": "不知疲倦",
+    "desc": "你拥有异于常人的精力，每天都充满了希望，每月精力+ 5/级",
+    "level": 1,
+    "effect": {
+      "power": 5
+    },
+    "percent": 100,
+    "type": 2
+  },
+  {
+    "id": "10",
+    "name": "繁星圣火",
+    "desc": "欲望暴涨，每天都有求知的精神,每月精力+ 6/级",
+    "level": 1,
+    "effect": {
+      "power": 3
+    },
+    "percent": 100,
+    "type": 2
+  },
+  {
+    "id": "pay",
+    "name": "赌鬼",
+    "desc": "好赌成性，每天的支出大额增加，每月支出+500/级",
+    "level": 1,
+    "effect": {
+      "monthPay": 500
+    },
+    "percent": 100,
+    "type": 2
+  },
+  {
+    "id": "12",
+    "name": "游戏玩家",
+    "desc": "游戏的忠实玩家，每天的欲望都能得到释放，每月娱乐增强 +10/级",
+    "level": 1,
+    "effect": {
+      "desire": 5
+    },
+    "percent": 100,
+    "type": 2
+  },
+  {
+    "id": "chance",
+    "name": "运气爆棚",
+    "desc": "运气爆炸，每个月免费刷新商店1次， 0.5次 / 级",
+    "level": 1,
+    "effect": {
+      "card": 1
+    },
+    "percent": 68,
+    "type": 3
+  }
+]

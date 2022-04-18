@@ -1,0 +1,672 @@
+[
+  {
+    "id": "tili",
+    "name": "体力卡",
+    "desc": "获得精力",
+    "count": 0,
+    "effect": {
+      "power": 100
+    },
+    "cost": 0,
+    "percent": 100,
+    "type": "live"
+  },
+  {
+    "id": "2",
+    "name": "财富卡",
+    "desc": "获得特定财富",
+    "count": 10,
+    "effect": {
+      "money": 200
+    },
+    "cost": 0,
+    "percent": 80,
+    "type": "live"
+  },
+  {
+    "id": "3",
+    "name": "长寿卡",
+    "desc": "获得生命延长",
+    "count": 20,
+    "effect": {
+      "life": 1
+    },
+    "cost": 50000,
+    "percent": 25,
+    "type": "live"
+  },
+  {
+    "id": "4",
+    "name": "智力卡",
+    "desc": "获得智力提升",
+    "count": 20,
+    "effect": {
+      "learn": 10
+    },
+    "cost": 50000,
+    "percent": 15,
+    "type": "live"
+  },
+  {
+    "id": "5",
+    "name": "幸运卡",
+    "desc": "获得幸运值提升",
+    "count": 0,
+    "effect": {
+      "lucky": 10
+    },
+    "cost": 2000,
+    "percent": 15,
+    "type": "live"
+  },
+  {
+    "id": "6",
+    "name": "资产提升卡",
+    "desc": "提升一级产业",
+    "count": 10,
+    "effect": {
+      "level": 2
+    },
+    "cost": 150000,
+    "percent": 45,
+    "type": "boss"
+  },
+  {
+    "id": "7",
+    "name": "重生卡",
+    "desc": "更换一项技能",
+    "count": 50,
+    "effect": {
+      "skill": 1
+    },
+    "cost": 100000,
+    "percent": 15,
+    "type": "skill"
+  },
+  {
+    "id": "11",
+    "name": "改名卡",
+    "desc": "到派出所更改户籍姓名，重新做人",
+    "count": 20,
+    "effect": {
+      "name": 1
+    },
+    "cost": 3,
+    "percent": 60,
+    "type": "name"
+  },
+  {
+    "id": "12",
+    "name": "欲望卡",
+    "desc": "娱乐性暴涨，同时获得大额体力",
+    "count": 0,
+    "effect": {
+      "desire": 50,
+      "power": 50,
+      "hungry": -30
+    },
+    "cost": 200,
+    "percent": 35,
+    "type": "live"
+  },
+  {
+    "id": "13",
+    "name": "拼搏卡",
+    "desc": "获得一次拼命赚钱的机会",
+    "count": 20,
+    "effect": {
+      "money": 1000,
+      "hungry": -60
+    },
+    "cost": 100,
+    "percent": 50,
+    "type": "live"
+  },
+  {
+    "id": "14",
+    "name": "义务教育卡",
+    "desc": "提升一层学历,最高到高中",
+    "count": 50,
+    "effect": {
+      "learn": 2,
+      "charm": 2,
+      "hungry": -20
+    },
+    "cost": 3000,
+    "percent": 20,
+    "type": "edu"
+  },
+  {
+    "id": "shoushi",
+    "name": "硕士卡",
+    "desc": "提升学历到硕士",
+    "count": 80,
+    "effect": {
+      "learn": 15,
+      "charm": 10
+    },
+    "cost": 200000,
+    "percent": 20,
+    "type": "edu"
+  },
+  {
+    "id": "boshi",
+    "name": "博士卡",
+    "desc": "提升学历到博士",
+    "count": 80,
+    "effect": {
+      "learn": 15,
+      "charm": 10
+    },
+    "cost": 200000,
+    "percent": 8,
+    "type": "edu"
+  },
+  {
+    "id": "inverst",
+    "name": "创业卡",
+    "desc": "投资一项资产",
+    "count": 30,
+    "effect": {
+      "level": 1
+    },
+    "cost": 1000,
+    "percent": 90,
+    "type": "boss"
+  },
+  {
+    "id": "16",
+    "name": "努力工作卡",
+    "desc": "工作上积极努力，积累经验",
+    "count": 40,
+    "effect": {
+      "work": 0,
+      "hungry": -30
+    },
+    "cost": 200,
+    "percent": 50,
+    "type": "work"
+  },
+  {
+    "id": "17",
+    "name": "跳槽卡",
+    "desc": "更换一份职业",
+    "count": 30,
+    "effect": {
+      "work": 1
+    },
+    "cost": 200,
+    "percent": 60,
+    "type": "work"
+  },
+  {
+    "id": "18",
+    "name": "晋升卡",
+    "desc": "职级提升，工资翻倍",
+    "count": 50,
+    "effect": {
+      "work": 2
+    },
+    "cost": 500,
+    "percent": 25,
+    "type": "work"
+  },
+  {
+    "id": "20",
+    "name": "酗酒卡",
+    "desc": "畅快痛饮，人生几何",
+    "count": 40,
+    "effect": {
+      "desire": 50,
+      "hungry": 30
+    },
+    "cost": 500,
+    "percent": 60,
+    "type": "live"
+  },
+  {
+    "id": "21",
+    "name": "娱乐卡",
+    "desc": "进行娱乐活动，降低欲望",
+    "count": 30,
+    "effect": {
+      "desire": 30,
+      "hungry": -20
+    },
+    "cost": 350,
+    "percent": 60,
+    "type": "live"
+  },
+  {
+    "id": "22",
+    "name": "免贷卡",
+    "desc": "这个月房贷全免",
+    "count": 30,
+    "effect": {
+      "house": 1
+    },
+    "cost": 100,
+    "percent": 46,
+    "type": "house"
+  },
+  {
+    "id": "23",
+    "name": "食物卡",
+    "desc": "基础的进食需求",
+    "count": 1,
+    "effect": {
+      "hungry": 50,
+      "power": 30
+    },
+    "cost": 20,
+    "percent": 95,
+    "type": "live"
+  },
+  {
+    "id": "daxue",
+    "name": "大学卡",
+    "desc": "获得大学的学历，学习能力获得提升，魅力提升",
+    "count": 20,
+    "effect": {
+      "learn": 10,
+      "charm": 5
+    },
+    "cost": 100000,
+    "percent": 35,
+    "type": "edu"
+  },
+  {
+    "id": "24",
+    "name": "神秘交易卡",
+    "desc": "出卖寿命，获得大额金钱",
+    "count": 10,
+    "effect": {
+      "life": -24,
+      "money": 50000,
+      "hungry": -60
+    },
+    "cost": 200,
+    "percent": 20,
+    "type": "live"
+  },
+  {
+    "id": "25",
+    "name": "临时工",
+    "desc": "去工地打临工，累但充实",
+    "count": 50,
+    "effect": {
+      "money": 300,
+      "hungry": -60
+    },
+    "cost": 0,
+    "percent": 100,
+    "type": "live"
+  },
+  {
+    "id": "die",
+    "name": "高危临时工",
+    "desc": "去当催债的临时工，面临被k的风险",
+    "count": 60,
+    "effect": {
+      "money": 3000,
+      "hungry": -100
+    },
+    "cost": 0,
+    "percent": 60,
+    "type": "live"
+  },
+  {
+    "id": "26",
+    "name": "医疗保健卡",
+    "desc": "获得去医院看病的机会",
+    "count": 30,
+    "effect": {
+      "money": -300
+    },
+    "cost": 20,
+    "percent": 50,
+    "type": "illness"
+  },
+  {
+    "id": "27",
+    "name": "大餐卡",
+    "desc": "饱餐一顿",
+    "count": 10,
+    "effect": {
+      "hungry": 150,
+      "desire": 30,
+      "power": 100
+    },
+    "cost": 150,
+    "percent": 80,
+    "type": "live"
+  },
+  {
+    "id": "28",
+    "name": "自助餐卡",
+    "desc": "丰盛的海鲜自助大餐",
+    "count": 20,
+    "effect": {
+      "hungry": 200,
+      "power": 80,
+      "desire": 35
+    },
+    "cost": 250,
+    "percent": 70,
+    "type": "live"
+  },
+  {
+    "id": "29",
+    "name": "天赋升级卡",
+    "desc": "可直接升级你的天赋",
+    "count": 50,
+    "effect": {
+      "level": 2
+    },
+    "cost": 10000,
+    "percent": 30,
+    "type": "skill"
+  },
+  {
+    "id": "30",
+    "name": "商业思维卡",
+    "desc": "大幅提升你的商业思维",
+    "count": 20,
+    "effect": {
+      "boss": 10
+    },
+    "cost": 10000,
+    "percent": 38,
+    "type": "live"
+  },
+  {
+    "id": "31",
+    "name": "医保卡",
+    "desc": "使用医保看病，费用大幅度降低",
+    "count": 10,
+    "cost": 200,
+    "percent": 50,
+    "type": "illness"
+  },
+  {
+    "id": "32",
+    "name": "能量卡",
+    "desc": "补充大额的精力",
+    "count": 5,
+    "effect": {
+      "power": 200,
+      "hungry": 20
+    },
+    "cost": 150,
+    "percent": 58,
+    "type": "live"
+  },
+  {
+    "id": "33",
+    "name": "管理学习卡",
+    "desc": "能补充商业管理知识，提升企业受益",
+    "count": 40,
+    "effect": {
+      "boss": 5
+    },
+    "cost": 10000,
+    "percent": 36,
+    "type": "live"
+  },
+  {
+    "id": "34",
+    "name": "睡觉卡",
+    "desc": "睡个天荒地老，补充大部分的精力",
+    "count": 0,
+    "effect": {
+      "power": 280,
+      "hungry": -60,
+      "desire": -20
+    },
+    "cost": 0,
+    "percent": 20,
+    "type": "live"
+  },
+  {
+    "id": "35",
+    "name": "资产破产卡",
+    "desc": "让一家公司破产，避免财务危机",
+    "count": 20,
+    "effect": {
+      "level": 3
+    },
+    "cost": 0,
+    "percent": 70,
+    "type": "boss"
+  },
+  {
+    "id": "36",
+    "name": "魅力卡",
+    "desc": "提升自己的魅力，吸引众人的眼光",
+    "count": 10,
+    "effect": {
+      "charm": 5
+    },
+    "cost": 1000,
+    "percent": 60,
+    "type": "live"
+  },
+  {
+    "id": "37",
+    "name": "狗屎运",
+    "desc": "路上踩到狗屎，个人幸运值大大提升",
+    "count": 10,
+    "effect": {
+      "lucky": 2
+    },
+    "cost": 10,
+    "percent": 60,
+    "type": "live"
+  },
+  {
+    "id": "38",
+    "name": "健身卡",
+    "desc": "锻炼身体，强健体魄",
+    "count": 30,
+    "effect": {
+      "charm": 1,
+      "hungry": -50,
+      "desire": 20
+    },
+    "cost": 60,
+    "percent": 70,
+    "type": "live"
+  },
+  {
+    "id": "39",
+    "name": "阅读卡",
+    "desc": "学习课余的知识，提升个人学习能力",
+    "count": 20,
+    "effect": {
+      "learn": 2
+    },
+    "cost": 5,
+    "percent": 50,
+    "type": "live"
+  },
+  {
+    "id": "40",
+    "name": " DD卡",
+    "desc": "免费刷新一次商店",
+    "count": 1,
+    "effect": {
+      "card": 1
+    },
+    "cost": 500,
+    "percent": 70,
+    "type": "card"
+  },
+  {
+    "id": "41",
+    "name": "VIP卡片",
+    "desc": "给予3次刷卡的机会",
+    "count": 1,
+    "effect": {
+      "card": 3
+    },
+    "cost": 1500,
+    "percent": 50,
+    "type": "card"
+  },
+  {
+    "id": "42",
+    "name": "免费领现金",
+    "desc": "免费获取金钱",
+    "count": 30,
+    "effect": {
+      "money": 1000
+    },
+    "cost": 0,
+    "percent": 30,
+    "type": "live"
+  },
+  {
+    "id": "43",
+    "name": "全学籍卡",
+    "desc": "下回合刷出的卡全部为学历卡",
+    "count": 35,
+    "effect": {
+      "cardType": "edu"
+    },
+    "cost": 20000,
+    "percent": 30,
+    "type": "cardType"
+  },
+  {
+    "id": "44",
+    "name": "全功能卡",
+    "desc": "下回合刷出的卡全部为生活卡",
+    "count": 40,
+    "effect": {
+      "cardType": "live"
+    },
+    "cost": 10000,
+    "percent": 35,
+    "type": "cardType"
+  },
+  {
+    "id": "45",
+    "name": "全运气卡",
+    "desc": "下回合刷出的卡全部为运气卡",
+    "count": 50,
+    "effect": {
+      "cardType": "card"
+    },
+    "cost": 30000,
+    "percent": 25,
+    "type": "cardType"
+  },
+  {
+    "id": "46",
+    "name": "全工作卡",
+    "desc": "下回合刷出的卡全部为工作卡",
+    "count": 60,
+    "effect": {
+      "cardType": "work"
+    },
+    "cost": 50000,
+    "percent": 23,
+    "type": "cardType"
+  },
+  {
+    "id": "47",
+    "name": "全事业卡",
+    "desc": "下回合刷出的卡全部为事业卡",
+    "count": 100,
+    "effect": {
+      "cardType": "boss"
+    },
+    "cost": 30000,
+    "percent": 20,
+    "type": "cardType"
+  },
+  {
+    "id": "order",
+    "name": "大订单卡",
+    "desc": "接下大额订单，一夜暴富",
+    "count": 10,
+    "effect": {
+      "count": 8
+    },
+    "cost": 299,
+    "percent": 85,
+    "type": "company"
+  },
+  {
+    "id": "worker",
+    "name": "招聘卡",
+    "desc": "发布人才招聘信息，公司员工+1",
+    "count": 20,
+    "effect": {
+      "worker": 1
+    },
+    "cost": 100,
+    "percent": 70,
+    "type": "company"
+  },
+  {
+    "id": "worker",
+    "name": "大型招聘会",
+    "desc": "举行大型招聘会，公司员工+10",
+    "count": 50,
+    "effect": {
+      "worker": 10
+    },
+    "cost": 2000,
+    "percent": 75,
+    "type": "company"
+  },
+  {
+    "id": "worker",
+    "name": "解雇卡",
+    "desc": "解雇人才，公司员工-1",
+    "count": 30,
+    "effect": {
+      "worker": -1
+    },
+    "cost": 200,
+    "percent": 70,
+    "type": "company"
+  },
+  {
+    "id": "worker",
+    "name": "裁员卡",
+    "desc": "大批量解雇员工，避免财务危机，员工-5",
+    "count": 40,
+    "effect": {
+      "worker": -5
+    },
+    "cost": 1000,
+    "percent": 75,
+    "type": "company"
+  },
+  {
+    "id": "stock",
+    "name": "仓库扩容卡",
+    "desc": "扩大仓库，解决库存问题",
+    "count": 30,
+    "effect": {
+      "stock": 2000
+    },
+    "cost": 10000,
+    "percent": 75,
+    "type": "company"
+  },
+  {
+    "id": "order",
+    "name": "小额订单卡",
+    "desc": "小额的订单，解决燃煤之急",
+    "count": 15,
+    "effect": {
+      "count": 3
+    },
+    "cost": 100,
+    "percent": 86,
+    "type": "company"
+  }
+]

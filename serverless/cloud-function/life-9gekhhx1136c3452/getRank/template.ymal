@@ -1,0 +1,20 @@
+
+Resources:
+  life-9gekhhx1136c3452:
+    Type: TencentCloud::Serverless::Namespace
+    getRank:
+      Properties:
+        CodeUri: .
+        Description: ''
+        Environment:
+          Variables: {}
+        Events: {}
+        Handler: index.main
+        MemorySize: 256
+        Role: TCB_QcsRole
+        Runtime: Nodejs10.15
+        Timeout: 20
+        VpcConfig:
+          SubnetId: ''
+          VpcId: ''
+      Type: TencentCloud::Serverless::Function

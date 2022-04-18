@@ -1,0 +1,276 @@
+{
+	"game": {
+		"name": "奶茶店模拟器",
+		"appid": "609912816",
+		"cid": "0"
+	},
+	"configs": [
+		{
+			"appid": "670136506",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": true,
+					"params": {
+						"env_id": "cdm-work-6g97ocxo7b5aa2a7",
+						"plugin_version": "0.7.2_1.3.3"
+					}
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "615195368",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": true
+				},
+				{
+					"service_id": "312",
+					"enable": false
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "640216275",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": true,
+					"params": {
+						"env_id": "math-fly-5gqcnqpl0100f8c7",
+						"plugin_version": "0.7.2_1.3.3"
+					}
+				},
+				{
+					"service_id": "269",
+					"enable": false
+				},
+				{
+					"service_id": "314",
+					"enable": true,
+					"params": {
+						"appIds": {
+							"android": "5530EEE8DBA1B6BB4E45E7CBEBEE7F74",
+							"ios": ""
+						},
+						"adEnabledMap": {
+							"Pangle": true,
+							"Tencent": true
+						},
+						"isPublishInMainlandChina": true,
+						"paramMap": {},
+						"enableIos14Adaptation": false,
+						"userTrackingUsageDesc": "",
+						"httpProxyServer": "",
+						"cocosUid": "1803304",
+						"cocosAppId": "640216275",
+						"plugin_version": "0.5.5_6.4.4.1_5.7.1"
+					}
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "640216275",
+			"services": [
+				{
+					"service_id": "269",
+					"enable": false
+				},
+				{
+					"service_id": "314",
+					"enable": true,
+					"params": {
+						"appIds": {
+							"android": "5530EEE8DBA1B6BB4E45E7CBEBEE7F74",
+							"ios": ""
+						},
+						"adEnabledMap": {
+							"Pangle": true,
+							"Tencent": true
+						},
+						"isPublishInMainlandChina": true,
+						"paramMap": {},
+						"enableIos14Adaptation": false,
+						"userTrackingUsageDesc": "",
+						"httpProxyServer": "",
+						"cocosUid": "1803304",
+						"cocosAppId": "640216275",
+						"plugin_version": "0.5.5_6.4.4.1_5.7.1"
+					}
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "614317442",
+			"services": [
+				{
+					"service_id": "314",
+					"enable": true,
+					"params": {
+						"appIds": {
+							"android": "5530EEE8DBA1B6BB4E45E7CBEBEE7F74",
+							"ios": ""
+						},
+						"adEnabledMap": {
+							"Pangle": true,
+							"Tencent": true
+						},
+						"isPublishInMainlandChina": true,
+						"paramMap": {},
+						"enableIos14Adaptation": false,
+						"userTrackingUsageDesc": "",
+						"httpProxyServer": "",
+						"cocosUid": "1803304",
+						"cocosAppId": "614317442",
+						"plugin_version": "0.5.5_6.4.4.1_5.7.1"
+					}
+				},
+				{
+					"service_id": "272",
+					"enable": false
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "667933614",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": false
+				},
+				{
+					"service_id": "314",
+					"enable": true
+				},
+				{
+					"service_id": "269",
+					"enable": false
+				},
+				{
+					"service_id": "270",
+					"enable": false
+				},
+				{
+					"service_id": "235",
+					"enable": true,
+					"params": {
+						"appid": "667933614",
+						"store_id": "",
+						"store_id_platform": "",
+						"plugin_version": "1.3.7_2.2.1"
+					}
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "609912816",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": true,
+					"params": {
+						"env_id": "life-9gekhhx1136c3452",
+						"plugin_version": "0.7.2_1.3.3"
+					}
+				},
+				{
+					"service_id": "351",
+					"enable": false
+				},
+				{
+					"service_id": "314",
+					"enable": false,
+					"params": {
+						"appIds": {
+							"android": "123",
+							"ios": "123"
+						},
+						"adEnabledMap": {
+							"Pangle": true,
+							"Tencent": true
+						},
+						"isPublishInMainlandChina": true,
+						"paramMap": {},
+						"enableIos14Adaptation": true,
+						"userTrackingUsageDesc": "",
+						"httpProxyServer": "",
+						"cocosUid": "1803304",
+						"cocosAppId": "609912816",
+						"plugin_version": "0.5.5_6.4.4.1_5.7.1"
+					}
+				}
+			]
+		},
+		{
+			"appid": "667933614",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": false
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "609912816",
+			"services": [
+				{
+					"service_id": "272",
+					"enable": true,
+					"params": {
+						"env_id": "life-9gekhhx1136c3452",
+						"plugin_version": "0.7.2_1.3.3"
+					}
+				},
+				{
+					"service_id": "351",
+					"enable": false
+				},
+				{
+					"service_id": "314",
+					"enable": false,
+					"params": {
+						"appIds": {
+							"android": "123",
+							"ios": "123"
+						},
+						"adEnabledMap": {
+							"Pangle": true,
+							"Tencent": true
+						},
+						"isPublishInMainlandChina": true,
+						"paramMap": {},
+						"enableIos14Adaptation": true,
+						"userTrackingUsageDesc": "",
+						"httpProxyServer": "",
+						"cocosUid": "1803304",
+						"cocosAppId": "609912816",
+						"plugin_version": "0.5.5_6.4.4.1_5.7.1"
+					}
+				}
+			]
+		}
+	],
+	"needExecNative": true
+}

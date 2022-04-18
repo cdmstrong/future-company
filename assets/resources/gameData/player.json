@@ -1,0 +1,22 @@
+{
+  "1": {
+    "playerName": "陈东铭",
+    "age": 23,
+    "sex": "男",
+    "edu": "无",
+    "skill": 0,
+    "money": 0,
+    "product": [
+      "[]"
+    ],
+    "life": 500,
+    "lucky": 0,
+    "hungry": 300,
+    "health": 250,
+    "desire": 50,
+    "power": 200,
+    "learn": 20,
+    "charm": 20,
+    "boss": 0
+  }
+}
